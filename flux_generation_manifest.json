@@ -1,0 +1,181 @@
+{
+  "model_id": "black-forest-labs/FLUX.2-klein-4B",
+  "provider": "Black Forest Labs (Official Open-Weight FLUX.2)",
+  "steps": 4,
+  "guidance_scale": 1.0,
+  "dtype": "bfloat16",
+  "device": "NVIDIA GeForce RTX 4090",
+  "load_seconds": 1.44,
+  "characters": [
+    {
+      "id": "01_klaus_stortebeker",
+      "label": "KLAUS ST\u00d6RTEBEKER",
+      "seed": 4101,
+      "size": [
+        1024,
+        1024
+      ],
+      "seconds": 7.86,
+      "path": "/mnt/d/03-ai-content-data/bounty-factory/builds/encode-2026-flux-eleven-steps/characters/01_klaus_stortebeker.png",
+      "prompt": "Cinematic character portrait of weathered 35-year-old Northern European pirate captain, salt-bleached dark brown hair swept back, faint scar across left eyebrow, intense steel-blue eyes, trimmed stubbled jaw, soaked charcoal wool naval greatcoat with tarnished brass compass clasp over open coarse linen shirt, holding a hammered pewter drinking cup, standing on a rain-slicked wooden ship deck in North Sea mist at dusk, 35mm anamorphic film still, European historical prestige television drama, storm-slate teal and warm torchlight amber color grading, wet textures, natural film grain, cinematic chiaroscuro lighting, shallow depth of field, photorealistic, ultra-detailed, no text, no watermark"
+    },
+    {
+      "id": "02_greta_von_lubeck",
+      "label": "GRETA VON L\u00dcBECK",
+      "seed": 4102,
+      "size": [
+        1024,
+        1024
+      ],
+      "seconds": 10.24,
+      "path": "/mnt/d/03-ai-content-data/bounty-factory/builds/encode-2026-flux-eleven-steps/characters/02_greta_von_lubeck.png",
+      "prompt": "Cinematic character portrait of sharp-featured 29-year-old Northern European woman navigator, ash-blonde braid under dark waxed canvas storm coat over deep emerald brocade collar, silver-gray eyes, wind-chapped cheeks, holding a brass astrolabe, standing beside a wet oak ship wheel under warm brass lantern light and dark Baltic storm clouds, 35mm anamorphic film still, European historical prestige television drama, storm-slate teal and warm torchlight amber color grading, wet textures, natural film grain, cinematic chiaroscuro lighting, shallow depth of field, photorealistic, ultra-detailed, no text, no watermark"
+    },
+    {
+      "id": "03_godeke_michels",
+      "label": "G\u00d6DEKE MICHELS",
+      "seed": 4103,
+      "size": [
+        1024,
+        1024
+      ],
+      "seconds": 8.26,
+      "path": "/mnt/d/03-ai-content-data/bounty-factory/builds/encode-2026-flux-eleven-steps/characters/03_godeke_michels.png",
+      "prompt": "Cinematic character portrait of broad-shouldered 41-year-old North Sea quartermaster, braided copper-red beard, salt-crusted brown leather oilskin vest over heavy charcoal wool tunic, iron belt buckle, fierce defiant grin, resting a hand on a medieval iron boarding axe, ember sparks and sea spray behind him at twilight, 35mm anamorphic film still, European historical prestige television drama, storm-slate teal and warm torchlight amber color grading, wet textures, natural film grain, cinematic chiaroscuro lighting, shallow depth of field, photorealistic, ultra-detailed, no text, no watermark"
+    },
+    {
+      "id": "04_mayor_kersten_miles",
+      "label": "MAYOR KERSTEN MILES",
+      "seed": 4104,
+      "size": [
+        1024,
+        1024
+      ],
+      "seconds": 11.02,
+      "path": "/mnt/d/03-ai-content-data/bounty-factory/builds/encode-2026-flux-eleven-steps/characters/04_mayor_kersten_miles.png",
+      "prompt": "Cinematic character portrait of gaunt 54-year-old Hanseatic patrician lord mayor of Hamburg, swept silver hair, sharp aquiline nose, heavy crimson velvet robe trimmed with dark sable fur, ornate hammered gold chain of office, cold aristocratic glare, standing inside a dark candlelit brick Gothic Hamburg council hall, maps and crimson wax seal behind him, 35mm anamorphic film still, European historical prestige television drama, storm-slate teal and warm torchlight amber color grading, wet textures, natural film grain, cinematic chiaroscuro lighting, shallow depth of field, photorealistic, ultra-detailed, no text, no watermark"
+    }
+  ],
+  "keyframes": [
+    {
+      "id": "S01",
+      "label": "S01 \u00b7 GRASBROOK SCAFFOLD, HAMBURG 1401",
+      "seed": 5101,
+      "size": [
+        1280,
+        720
+      ],
+      "seconds": 34.46,
+      "path": "/mnt/d/03-ai-content-data/bounty-factory/builds/encode-2026-flux-eleven-steps/keyframes/S01.png",
+      "prompt": "Wide establishing cinematic shot of a rain-lashed timber execution scaffold on medieval Hamburg harbor at dusk in 1401, eleven chained sailors kneeling in wet mud before a dark crowd, flickering orange torches reflecting on wet cobblestones and dark Gothic brick Hanseatic warehouses, pouring rain, 35mm anamorphic film still, European historical prestige television drama, storm-slate teal and warm torchlight amber color grading, wet textures, natural film grain, cinematic chiaroscuro lighting, shallow depth of field, photorealistic, ultra-detailed, no text, no watermark"
+    },
+    {
+      "id": "S02",
+      "label": "S02 \u00b7 THE WAGER",
+      "seed": 5102,
+      "size": [
+        1280,
+        720
+      ],
+      "seconds": 10.31,
+      "path": "/mnt/d/03-ai-content-data/bounty-factory/builds/encode-2026-flux-eleven-steps/keyframes/S02.png",
+      "prompt": "Dramatic over-the-shoulder two-shot in pouring dusk rain on a wet wooden scaffold: weathered 35-year-old Northern European pirate captain, salt-bleached dark brown hair swept back, faint scar across left eyebrow, intense steel-blue eyes, trimmed stubbled jaw, soaked charcoal wool naval greatcoat with tarnished brass compass clasp over open coarse linen shirt kneeling calmly and staring defiantly up at gaunt 54-year-old Hanseatic patrician lord mayor of Hamburg, swept silver hair, sharp aquiline nose, heavy crimson velvet robe trimmed with dark sable fur, ornate hammered gold chain of office, cold aristocratic glare standing above him with cold contempt, torchlight rim light on wet faces and raindrops, 35mm anamorphic film still, European historical prestige television drama, storm-slate teal and warm torchlight amber color grading, wet textures, natural film grain, cinematic chiaroscuro lighting, shallow depth of field, photorealistic, ultra-detailed, no text, no watermark"
+    },
+    {
+      "id": "S03",
+      "label": "S03 \u00b7 AXE RISE & LIGHTNING",
+      "seed": 5103,
+      "size": [
+        1280,
+        720
+      ],
+      "seconds": 9.14,
+      "path": "/mnt/d/03-ai-content-data/bounty-factory/builds/encode-2026-flux-eleven-steps/keyframes/S03.png",
+      "prompt": "Extreme dramatic low-angle close-up of rain streaming down a massive forged iron executioner's axe blade raised high against black storm clouds split by a blinding white lightning bolt over medieval Hamburg spires, embers and rain streaks, 35mm anamorphic film still, European historical prestige television drama, storm-slate teal and warm torchlight amber color grading, wet textures, natural film grain, cinematic chiaroscuro lighting, shallow depth of field, photorealistic, ultra-detailed, no text, no watermark"
+    },
+    {
+      "id": "S04",
+      "label": "S04 \u00b7 NORTH SEA AMBUSH",
+      "seed": 5104,
+      "size": [
+        1280,
+        720
+      ],
+      "seconds": 10.16,
+      "path": "/mnt/d/03-ai-content-data/bounty-factory/builds/encode-2026-flux-eleven-steps/keyframes/S04.png",
+      "prompt": "Epic sweeping wide aerial sea shot of a towering medieval Hanseatic merchant cog battling massive dark North Sea storm waves and dense sea-fog as three sleek black Likedeeler raiding ships emerge swiftly from the mist with billowing dark sails, dramatic storm light, 35mm anamorphic film still, European historical prestige television drama, storm-slate teal and warm torchlight amber color grading, wet textures, natural film grain, cinematic chiaroscuro lighting, shallow depth of field, photorealistic, ultra-detailed, no text, no watermark"
+    },
+    {
+      "id": "S05",
+      "label": "S05 \u00b7 CAPTAIN'S BOARDING",
+      "seed": 5105,
+      "size": [
+        1280,
+        720
+      ],
+      "seconds": 9.41,
+      "path": "/mnt/d/03-ai-content-data/bounty-factory/builds/encode-2026-flux-eleven-steps/keyframes/S05.png",
+      "prompt": "Dynamic tracking mid-shot of weathered 35-year-old Northern European pirate captain, salt-bleached dark brown hair swept back, faint scar across left eyebrow, intense steel-blue eyes, trimmed stubbled jaw, soaked charcoal wool naval greatcoat with tarnished brass compass clasp over open coarse linen shirt leaping heroically through thick cannon smoke and flying wooden splinters onto the rain-drenched deck of a medieval treasure ship, charcoal wool coat billowing in the gale, glowing embers and grappling ropes in mid-air, 35mm anamorphic film still, European historical prestige television drama, storm-slate teal and warm torchlight amber color grading, wet textures, natural film grain, cinematic chiaroscuro lighting, shallow depth of field, photorealistic, ultra-detailed, no text, no watermark"
+    },
+    {
+      "id": "S06",
+      "label": "S06 \u00b7 THE LIKEDEELER CREW",
+      "seed": 5106,
+      "size": [
+        1280,
+        720
+      ],
+      "seconds": 7.77,
+      "path": "/mnt/d/03-ai-content-data/bounty-factory/builds/encode-2026-flux-eleven-steps/keyframes/S06.png",
+      "prompt": "Cinematic two-character medium shot on a rolling storm-swept ship deck: sharp-featured 29-year-old Northern European woman navigator, ash-blonde braid under dark waxed canvas storm coat over deep emerald brocade collar, silver-gray eyes, wind-chapped cheeks, holding a brass astrolabe sighting through a glowing brass astrolabe beside the wooden helm while broad-shouldered 41-year-old North Sea quartermaster, braided copper-red beard, salt-crusted brown leather oilskin vest over heavy charcoal wool tunic, iron belt buckle, fierce defiant grin pries open an ironbound Hanseatic treasure chest overflowing with silver coins under warm lantern glow, 35mm anamorphic film still, European historical prestige television drama, storm-slate teal and warm torchlight amber color grading, wet textures, natural film grain, cinematic chiaroscuro lighting, shallow depth of field, photorealistic, ultra-detailed, no text, no watermark"
+    },
+    {
+      "id": "S07",
+      "label": "S07 \u00b7 EQUAL SHARERS (LIKEDEELER)",
+      "seed": 5107,
+      "size": [
+        1280,
+        720
+      ],
+      "seconds": 8.03,
+      "path": "/mnt/d/03-ai-content-data/bounty-factory/builds/encode-2026-flux-eleven-steps/keyframes/S07.png",
+      "prompt": "Warm atmospheric crane shot of a torchlit midnight harbor wharf in medieval Friesland: jubilant impoverished dockworkers and families reaching up to catch shimmering silver coins and grain sacks thrown down from a wooden raiding ship, rich golden torchlight against cold midnight-blue sea, 35mm anamorphic film still, European historical prestige television drama, storm-slate teal and warm torchlight amber color grading, wet textures, natural film grain, cinematic chiaroscuro lighting, shallow depth of field, photorealistic, ultra-detailed, no text, no watermark"
+    },
+    {
+      "id": "S08",
+      "label": "S08 \u00b7 THE HANSEATIC TRAP",
+      "seed": 5108,
+      "size": [
+        1280,
+        720
+      ],
+      "seconds": 7.42,
+      "path": "/mnt/d/03-ai-content-data/bounty-factory/builds/encode-2026-flux-eleven-steps/keyframes/S08.png",
+      "prompt": "Ominous slow-burn interior shot inside a vaulted candlelit Hamburg council chamber: gaunt 54-year-old Hanseatic patrician lord mayor of Hamburg, swept silver hair, sharp aquiline nose, heavy crimson velvet robe trimmed with dark sable fur, ornate hammered gold chain of office, cold aristocratic glare sliding a crimson wax-sealed naval war chart across a heavy oak table carved with the North Sea island of Helgoland, twenty miniature warship markers encircling it, dramatic shadow play, 35mm anamorphic film still, European historical prestige television drama, storm-slate teal and warm torchlight amber color grading, wet textures, natural film grain, cinematic chiaroscuro lighting, shallow depth of field, photorealistic, ultra-detailed, no text, no watermark"
+    },
+    {
+      "id": "S09",
+      "label": "S09 \u00b7 HELGOLAND INFERNO",
+      "seed": 5109,
+      "size": [
+        1280,
+        720
+      ],
+      "seconds": 7.49,
+      "path": "/mnt/d/03-ai-content-data/bounty-factory/builds/encode-2026-flux-eleven-steps/keyframes/S09.png",
+      "prompt": "Spectacular night naval battle off sheer rocky cliffs of Helgoland: blazing tall canvas sails illuminating black churning storm waves with fiery orange reflections, weathered 35-year-old Northern European pirate captain, salt-bleached dark brown hair swept back, faint scar across left eyebrow, intense steel-blue eyes, trimmed stubbled jaw, soaked charcoal wool naval greatcoat with tarnished brass compass clasp over open coarse linen shirt silhouetted against towering flames on a burning ship bow raising a steel cutlass, sparks filling the rainy night sky, 35mm anamorphic film still, European historical prestige television drama, storm-slate teal and warm torchlight amber color grading, wet textures, natural film grain, cinematic chiaroscuro lighting, shallow depth of field, photorealistic, ultra-detailed, no text, no watermark"
+    },
+    {
+      "id": "S10",
+      "label": "S10 \u00b7 ELEVEN STEPS (CLIFFHANGER)",
+      "seed": 5110,
+      "size": [
+        1280,
+        720
+      ],
+      "seconds": 7.5,
+      "path": "/mnt/d/03-ai-content-data/bounty-factory/builds/encode-2026-flux-eleven-steps/keyframes/S10.png",
+      "prompt": "Powerful tight front close-up on the rain-drenched Grasbrook scaffold: weathered 35-year-old Northern European pirate captain, salt-bleached dark brown hair swept back, faint scar across left eyebrow, intense steel-blue eyes, trimmed stubbled jaw, soaked charcoal wool naval greatcoat with tarnished brass compass clasp over open coarse linen shirt standing fearless and unbroken as heavy rain streams down his scarred weathered face, subtle defiant smirk directed toward his eleven kneeling crewmen in soft-focus background, single warm torch flame reflecting in his steel-blue eyes, 35mm anamorphic film still, European historical prestige television drama, storm-slate teal and warm torchlight amber color grading, wet textures, natural film grain, cinematic chiaroscuro lighting, shallow depth of field, photorealistic, ultra-detailed, no text, no watermark"
+    }
+  ]
+}
