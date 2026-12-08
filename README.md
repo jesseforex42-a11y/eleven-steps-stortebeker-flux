@@ -1,25 +1,25 @@
-# ELEVEN STEPS (*Elf Schritte*) — Klaus Störtebeker
+# ELEVEN STEPS — Störtebeker (RTL Original Series Cold Open)
 
-> **Encode Club × Black Forest Labs `FLUX: In Production` — TV Series with RTL**
-> **Creator:** Sang Vo (`AlphaRail Studio`) · **Encode Join Code:** `9748700a`
-> **Visual Engine:** **100% Black Forest Labs FLUX** (`black-forest-labs/FLUX.2-klein-4B` local open-weight keyframes & character sheets; upgrading hero action beats to **FLUX 3 Video-with-Sound** for Final Cut)
-> **Audio & Post:** `TangoFlux` cinematic foley/SFX + multi-voice dramatic narration + FFmpeg 2.39:1 anamorphic compositing (`-14.0 LUFS` EBU R128)
+**Encode Club × Black Forest Labs — FLUX: In Production (`TV Series with RTL` Track)**  
+Produced by **AlphaRail Studio** (`jesseforex42@gmail.com`) | License: **MIT**
 
-## Logline & RTL Distribution Strategy
-*In 1401, ruthless Hanseatic trade barons starve the Baltic coast — until rogue captain Klaus Störtebeker and his "Equal Sharers" (Likedeeler) hijack the guild's gold fleet and turn piracy into a people's revolution, culminating in the impossible wager that forged a legend: eleven headless steps to save his crew.*
+## Live Deliverables (Final Cut + RTL+ Vertical Companion)
+- **16:9 Broadcast Final Cut (1080p 24fps, 2.39:1 Anamorphic, 77s, -13.5 LUFS):** https://youtu.be/HKZCc8nxeG0
+- **9:16 RTL+ Vertical Drama Companion Cut (1080×1920 24fps, 77s):** https://youtu.be/jwlWC7hseZY
+- **WIP Checkpoint Cut (Submitted Dec 8):** https://youtu.be/qc6GM1MSuYQ
 
-- **Format:** Flagship 8-episode swashbuckler event drama for **RTL Linear Primetime (20:15)** + extended cuts on **RTL+** + 60-second **9:16 vertical cliffhanger teasers**.
+## Production Pipeline (100% Official Black Forest Labs FLUX.2 + Local Generative Audio)
+1. **Visual Keyframes & Character Continuity (`generate_flux2_assets.py`):**
+   - Generated 4 locked 1024×1024 character sheets (`characters_sheet_2x2.png`: Klaus Störtebeker, Greta von Lübeck, Gödeke Michels, Mayor Kersten Miles) + 10 anamorphic 1280×720 keyframes (`S01..S10`, including upgraded `S03_v2.png` hammered Damascus executioner's blade) using **`black-forest-labs/FLUX.2-klein-4B`** (`diffusers`, `Flux2KleinPipeline`, `bfloat16`, RTX 4090).
+2. **Original Orchestral Score (`ACE-Step-1.5`):**
+   - Composed an 84s 48kHz stereo North Sea dark-cello, Viking war-drum, and storm-brass orchestral score (`audio/eleven_steps_score.wav`).
+3. **Stereo Sound Effects (`TangoFlux`):**
+   - Generated 3 layered cinema SFX stems (harbor rainstorm & bronze bell, North Sea gale & naval cannons, burning ship climax) via `declare-lab/TangoFlux`.
+4. **Broadcast Mastering (`assemble_final_cut.py`):**
+   - Multi-voice English narration (`edge-tts`), sidechain-ducked orchestral + SFX bed under dialogue, burned-in cinema subtitles, and EBU R128 broadcast loudness normalization (`-13.5 LUFS`).
 
-## Character Continuity Sheet (`100% FLUX.2-klein-4B`)
-![Locked Character Reference Sheets](characters_sheet_2x2.png)
-
-## 10-Shot Cold-Open Storyboard (`100% FLUX.2-klein-4B`)
-![10-Shot Anamorphic Storyboard](storyboard_contact_sheet.png)
-
-## Reproducible Pipeline (Every Seed & Prompt Logged)
-1. **Series Bible & 10-Beat Script:** [`SERIES_BIBLE_AND_STORYBOARD.md`](SERIES_BIBLE_AND_STORYBOARD.md)
-2. **Visual Generation (`FLUX.2-klein-4B`, `bfloat16`, `4` steps, locked seeds `4101–4104` & `5101–5110`):** [`generate_flux2_assets.py`](generate_flux2_assets.py) -> full reproducible metadata in [`flux_generation_manifest.json`](flux_generation_manifest.json).
-3. **Animatic Assembly & Audio Mix (`TangoFlux` SFX + VO + 2.39:1 Anamorphic FFmpeg `-14.0 LUFS`):** [`assemble_wip_animatic.py`](assemble_wip_animatic.py).
-
-## License
-MIT License — see [`LICENSE`](LICENSE). All visuals generated exclusively with Black Forest Labs FLUX models.
+## Contact Sheets
+- [`characters_sheet_2x2.png`](characters_sheet_2x2.png)
+- [`storyboard_contact_sheet.png`](storyboard_contact_sheet.png)
+- [`final_cut_contact_sheet.png`](final_cut_contact_sheet.png)
+- Full Series Bible & Beat Sheet: [`SERIES_BIBLE_AND_STORYBOARD.md`](SERIES_BIBLE_AND_STORYBOARD.md)
